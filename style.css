@@ -1,0 +1,9 @@
+  html,body{height:100%;margin:0;background:#05061a;overflow:hidden;font-family:system-ui,Segoe UI,Roboto}
+  button#startBtn{
+    position:fixed; left:50%; top:50%; transform:translate(-50%,-50%);
+    z-index:30; padding:16px 26px; border-radius:12px; border:0;
+    background:linear-gradient(90deg,#5fd,#3ab); color:#012; font-weight:700; font-size:16px;
+    box-shadow:0 12px 38px rgba(0,0,0,.6); cursor:pointer;
+  }
+  .hint{position:fixed; left:12px; bottom:12px; color:#bcdcff; font-size:13px; z-index:40}
+  canvas{display:block; position:fixed; inset:0; z-index:20}
