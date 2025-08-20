@@ -1,4 +1,7 @@
-# Dimensional Portal — Flying Superhero Animation
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=🦸‍♂️%20Dimensional%20Portal%20—%20Flying%20Superhero%20Animation&fontSize=28&fontAlignY=35&animation=twinkling" />
+</p>
 
 ---
 
